@@ -202,7 +202,7 @@ class Phase2Tests(unittest.TestCase):
             snapshot_path = repository.store_snapshots("phase2-test-run", result.snapshots)
             prediction_path = repository.store_predictions("phase2-test-run", result.predictions)
 
-        self.assertTrue(any(path.startswith("C:\\") for path in paths))
+        self.assertTrue(any(Path(path).is_absolute() and Path(path).is_file() for path in paths), paths)
         self.assertTrue(any(path.startswith("supabase:phase2_provider_runs") for path in paths))
         self.assertIn("supabase:phase2_snapshots", snapshot_path)
         self.assertIn("supabase:phase2_predictions", prediction_path)
