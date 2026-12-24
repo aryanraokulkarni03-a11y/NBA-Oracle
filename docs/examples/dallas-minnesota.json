@@ -1,0 +1,19 @@
+{
+  "game_id": "2026-04-03-dal-min",
+  "selected_team": "Minnesota Timberwolves",
+  "decision": "SKIP",
+  "stake_american": -125,
+  "best_american": -102,
+  "model_probability": 0.5467,
+  "stake_probability": 0.5556,
+  "best_probability": 0.505,
+  "source_quality": 0.2677,
+  "edge_vs_stake": -0.0088,
+  "expected_value": -0.0159,
+  "reasons": [
+    "source_quality_below_threshold",
+    "edge_too_small",
+    "stake_price_not_competitive",
+    "negative_expected_value"
+  ]
+}
