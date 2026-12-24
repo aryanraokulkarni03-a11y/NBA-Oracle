@@ -32,7 +32,7 @@ The [decision rules](nba_oracle/predictor.py) recorded all four reasons for **SK
 
 [Snapshot validation](nba_oracle/snapshots.py) rejects future source timestamps and future market quotes. Changing the recorded winner or closing price must leave the pregame decision unchanged.
 
-A separate [grading correction](https://github.com/aryanraokulkarni03-a11y/NBA-Oracle/commit/175adc6edb331209d528059135cfb001c8589cff) excluded synthetic test runs from live outcome grading. Its [regression test](tests/test_phase3_outcomes.py#L148) puts both kinds of run in the same temporary directory and checks which one gets graded.
+A separate [grading correction](https://github.com/aryanraokulkarni03-a11y/nba-oracle/commit/175adc6edb331209d528059135cfb001c8589cff) excluded synthetic test runs from live outcome grading. Its [regression test](tests/test_phase3_outcomes.py#L148) puts both kinds of run in the same temporary directory and checks which one gets graded.
 
 ## Test the full project
 
